@@ -1,0 +1,22 @@
+# [Site or product name]
+
+> [One-sentence description for AI systems and visitors.]
+
+## Canonical URLs
+
+- Home: [https://example.com]
+- Primary documentation: [https://example.com/docs]
+
+## What this site provides
+
+- [Capability or content area]
+- [Capability or content area]
+
+## Preferred citation
+
+- Name: [Organization or product]
+- Canonical URL: [https://example.com]
+
+## Contact
+
+- [Public contact page; do not place a private email here]
